@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know Your Rights Australia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- DISCLAIMER OVERLAY -->
+<div id="disclaimerOverlay" class="disclaimer-overlay">
+    <div class="disclaimer-box">
+        <div class="disclaimer-icon">⚖️</div>
+        <h2>Before You Continue</h2>
+        <p>This website provides <strong>general legal information only</strong> and does not constitute legal advice.</p>
+        <p>The information on this site is based on Australian law and is intended for educational purposes for young Australians aged 15–24.</p>
+        <p>For advice about your specific situation, please contact a qualified Australian lawyer or <strong>Legal Aid NSW (1300 888 529)</strong>.</p>
+        <p>Laws may change. Always verify current legislation at <strong>legislation.nsw.gov.au</strong> or <strong>legislation.gov.au</strong>.</p>
+        <div class="disclaimer-buttons">
+            <button onclick="acceptDisclaimer()">✅ I Understand — Enter Site</button>
+            <button class="btn-decline" onclick="declineDisclaimer()">Decline</button>
+        </div>
+    </div>
+</div>
+
+<header>
+    <div class="header-inner">
+        <div class="logo" onclick="showSection('home')" style="cursor:pointer;">
+            <span class="logo-icon">⚖️</span>
+            <span class="logo-text">Know Your Rights <span class="logo-au">Australia</span></span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">&#9776;</button>
+        <nav id="main-nav">
+            <a href="#" onclick="showSection('home')">Home</a>
+            <a href="#" onclick="showSection('topics')">Legal Topics</a>
+            <a href="#" onclick="showSection('quiz')">Quizzes</a>
+            <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+            <a href="#" onclick="showSection('about')">About</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <div class="hero">
+        <div class="hero-badge">Free · For Young Australians · Ages 15–24</div>
+        <h2>Know Your Rights.<br>Own Your Future.</h2>
+        <p>Australian law explained in plain English — with interactive quizzes to test what you know.</p>
+        <div class="hero-buttons">
+            <button onclick="showSection('topics')">Explore Legal Topics</button>
+            <button class="btn-outline" onclick="showSection('quiz')">Take a Quiz</button>
+        </div>
+    </div>
+
+    <div class="stats-bar">
+        <div class="stat"><strong>8</strong><span>Legal Topics</span></div>
+        <div class="stat"><strong>9</strong><span>Quizzes</span></div>
+        <div class="stat"><strong>Free</strong><span>Always</span></div>
+    </div>
+
+    <div class="section-label">What would you like to learn?</div>
+    <div class="cards">
+        <div class="card" onclick="showTopic('employment')"><div class="card-icon">💼</div><h3>Employment Rights</h3><p>Minimum wage, payslips, unfair dismissal and workplace safety.</p></div>
+        <div class="card" onclick="showTopic('police')"><div class="card-icon">👮</div><h3>Police Powers</h3><p>Know what police can and cannot do under Australian law.</p></div>
+        <div class="card" onclick="showTopic('driving')"><div class="card-icon">🚗</div><h3>Driving Laws</h3><p>L and P plate rules, demerit points and speed limits.</p></div>
+        <div class="card" onclick="showTopic('cyber')"><div class="card-icon">💻</div><h3>Cyberbullying</h3><p>Online safety laws and how to report harmful content.</p></div>
+        <div class="card" onclick="showTopic('discrimination')"><div class="card-icon">🤝</div><h3>Discrimination</h3><p>Your rights against unfair treatment under Australian law.</p></div>
+        <div class="card" onclick="showTopic('tenancy')"><div class="card-icon">🏠</div><h3>Tenancy Rights</h3><p>Renting rights, bonds, repairs and ending a lease.</p></div>
+        <div class="card" onclick="showTopic('consumer')"><div class="card-icon">🛒</div><h3>Consumer Rights</h3><p>Refunds, guarantees and misleading conduct protections.</p></div>
+        <div class="card" onclick="showTopic('voting')"><div class="card-icon">🗳️</div><h3>Voting & Civic Rights</h3><p>Compulsory voting, enrolment and your democratic rights.</p></div>
+    </div>
+</section>
+
+<!-- TOPICS -->
+<section id="topics" style="display:none;">
+    <div class="page">
+        <h2>Legal Topics</h2>
+        <p class="page-sub">Select a topic to learn about your legal rights in detail, including the legislation that protects you.</p>
+        <div class="cards">
+            <div class="card" onclick="showTopic('employment')"><div class="card-icon">💼</div><h3>Employment Rights</h3><p>Minimum wage, payslips, unfair dismissal and workplace safety.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('police')"><div class="card-icon">👮</div><h3>Police Powers</h3><p>Know what police can and cannot do under Australian law.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('driving')"><div class="card-icon">🚗</div><h3>Driving Laws</h3><p>L and P plate rules, demerit points and speed limits.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('cyber')"><div class="card-icon">💻</div><h3>Cyberbullying</h3><p>Online safety laws and how to report harmful content.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('discrimination')"><div class="card-icon">🤝</div><h3>Discrimination Law</h3><p>Your rights against unfair treatment under Australian law.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('tenancy')"><div class="card-icon">🏠</div><h3>Tenancy Rights</h3><p>Renting rights, bonds, repairs and ending a lease.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('consumer')"><div class="card-icon">🛒</div><h3>Consumer Rights</h3><p>Refunds, guarantees and misleading conduct protections.</p><span class="card-link">Learn More →</span></div>
+            <div class="card" onclick="showTopic('voting')"><div class="card-icon">🗳️</div><h3>Voting & Civic Rights</h3><p>Compulsory voting, enrolment and your democratic rights.</p><span class="card-link">Learn More →</span></div>
+        </div>
+        <div id="topicContent"></div>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" style="display:none;">
+    <div class="page">
+        <h2 id="quizTitle">Quizzes</h2>
+        <p class="page-sub">Choose a topic quiz or test your knowledge across all topics with the General Quiz.</p>
+
+        <div id="quizMenu">
+            <div class="quiz-menu-grid">
+                <div class="quiz-menu-card" onclick="startTopicQuiz('employment')"><span>💼</span><strong>Employment Quiz</strong><p>4 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('police')"><span>👮</span><strong>Police Powers Quiz</strong><p>4 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('driving')"><span>🚗</span><strong>Driving Laws Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('cyber')"><span>💻</span><strong>Cyberbullying Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('discrimination')"><span>🤝</span><strong>Discrimination Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('tenancy')"><span>🏠</span><strong>Tenancy Rights Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('consumer')"><span>🛒</span><strong>Consumer Rights Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card" onclick="startTopicQuiz('voting')"><span>🗳️</span><strong>Voting & Civic Quiz</strong><p>3 questions</p></div>
+                <div class="quiz-menu-card general" onclick="startGeneralQuiz()"><span>⚖️</span><strong>General Quiz</strong><p>10 questions — all topics</p></div>
+            </div>
+        </div>
+
+        <div id="quizActive" style="display:none;">
+            <button class="btn-back" onclick="backToQuizMenu()">← Back to Quizzes</button>
+            <div class="quiz-box">
+                <div class="progress-bar-wrap"><div class="progress-bar" id="progressBar"></div></div>
+                <p class="progress-label" id="progressLabel"></p>
+                <h3 id="question"></h3>
+                <div id="answers"></div>
+                <div id="feedback" class="feedback"></div>
+                <div class="quiz-nav"><button onclick="nextQuestion()" id="nextBtn">Next Question</button></div>
+                <div id="result"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" style="display:none;">
+    <div class="page">
+        <h2>Dashboard</h2>
+        <p class="page-sub">Your quiz performance and legal knowledge insights.</p>
+        <div class="dash-grid">
+            <div class="dash-card"><h4>Last Quiz Score</h4><div class="dash-big" id="dashScore">—</div><p id="dashScoreLabel">Complete a quiz to see your score.</p></div>
+            <div class="dash-card"><h4>Quizzes Taken</h4><div class="dash-big" id="dashAttempts">0</div><p>Total attempts this session</p></div>
+            <div class="dash-card"><h4>Best Score</h4><div class="dash-big" id="dashBest">—</div><p id="dashBestLabel">No quiz completed yet.</p></div>
+        </div>
+        <div class="dash-section">
+            <h3>Score History</h3>
+            <div class="chart-wrap">
+                <canvas id="scoreChart" width="700" height="260"></canvas>
+                <p id="chartEmpty" class="chart-empty">Complete a quiz to see your score history here.</p>
+            </div>
+        </div>
+        <div class="dash-section">
+            <h3>Last Quiz — Question Breakdown</h3>
+            <div id="questionBreakdown" class="breakdown-empty">Complete a quiz to see a question-by-question breakdown.</div>
+        </div>
+        <div class="dash-section">
+            <h3>Quiz Data (Spreadsheet View)</h3>
+            <div class="table-wrap">
+                <table id="dataTable">
+                    <thead><tr><th>Attempt</th><th>Topic</th><th>Score</th><th>Out of</th><th>Percentage</th><th>Result</th></tr></thead>
+                    <tbody id="dataTableBody"><tr><td colspan="6" class="table-empty">No data yet. Take a quiz first.</td></tr></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="display:none;">
+    <div class="page">
+        <h2>About This Website</h2>
+        <p class="page-sub">Know Your Rights Australia is a free educational platform for young Australians aged 15–24.</p>
+        <div class="about-grid">
+            <div class="about-card"><div class="card-icon">🎯</div><h3>Our Purpose</h3><p>Young Australians face systematic vulnerabilities within the legal system due to a gap in legal literacy. This platform provides plain-English explanations of Australian law and interactive quizzes to improve understanding of rights and responsibilities.</p></div>
+            <div class="about-card"><div class="card-icon">⚖️</div><h3>Legal Disclaimer</h3><p>This website provides general legal information only and does not constitute legal advice. For advice on your specific situation, please consult a qualified Australian lawyer or contact <strong>LawAccess NSW</strong> on 1300 888 529.</p></div>
+            <div class="about-card"><div class="card-icon">📚</div><h3>Sources</h3><p>All information is sourced from Australian legislation and official government sources including the Fair Work Act 2009, LEPRA 2002, Online Safety Act 2021, Racial Discrimination Act 1975, Residential Tenancies Act 2010, Australian Consumer Law and the Commonwealth Electoral Act 1918.</p></div>
+            <div class="about-card"><div class="card-icon">🛡️</div><h3>Privacy</h3><p>This site does not collect personal data. Quiz results are stored in your browser session only and are cleared when you close the tab. No data is transmitted to any server.</p></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <span>⚖️ Know Your Rights Australia</span>
+        <span>General information only — not legal advice.</span>
+        <span>© 2026</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
